@@ -48,8 +48,8 @@ void main() {
     final controller = await tester.runAsync(() => _createInitializedController(audio));
     addTearDown(controller!.dispose);
 
-    expect(controller.songs.length, 15);
-    expect(controller.songs.where((s) => s.language == RhymeLanguage.english).length, 5);
+    expect(controller.songs.length, 20);
+    expect(controller.songs.where((s) => s.language == RhymeLanguage.english).length, 10);
     expect(controller.songs.where((s) => s.language == RhymeLanguage.tamil).length, 10);
     expect(controller.characters.length, 4);
     expect(controller.instruments.length, 6);
@@ -63,11 +63,11 @@ void main() {
     expect(find.text('Play'), findsOneWidget);
     expect(find.text('Games'), findsOneWidget);
     await tester.scrollUntilVisible(
-      find.text('Nursery Rhymes (15)'),
+      find.text('Nursery Rhymes (20)'),
       250,
       scrollable: find.byType(Scrollable).first,
     );
-    expect(find.text('Nursery Rhymes (15)'), findsOneWidget);
+    expect(find.text('Nursery Rhymes (20)'), findsOneWidget);
   });
 
   testWidgets('Filters Tamil/English songs and toggles favorites', (tester) async {

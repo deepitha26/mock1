@@ -188,5 +188,195 @@
       "assets/audio/xylo_g5.wav",
       "assets/audio/xylo_f5.wav"
     ]
+  },
+  {
+    "id": "en_wheels_bus",
+    "language": "english",
+    "titleNative": "The Wheels on the Bus",
+    "titleTranslit": null,
+    "bpm": 112,
+    "durationMs": 12000,
+    "themeColorHex": "#F59E0B",
+    "characterId": "milo",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "The wheels on the bus go round and round", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "Round and round, round and round", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "The horn on the bus goes beep, beep, beep", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "All through the town!", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 650, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 1800, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" },
+      { "timestampMs": 2950, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Clink" },
+      { "timestampMs": 4100, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 5250, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" },
+      { "timestampMs": 6400, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 7550, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 8700, "laneIndex": 2, "instrumentId": "drum", "cueLabel": "Tap" },
+      { "timestampMs": 9850, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_c5.wav"
+    ]
+  },
+  {
+    "id": "en_humpty_dumpty",
+    "language": "english",
+    "titleNative": "Humpty Dumpty",
+    "titleTranslit": null,
+    "bpm": 100,
+    "durationMs": 12000,
+    "themeColorHex": "#EC4899",
+    "characterId": "bolo",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "Humpty Dumpty sat on a wall", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "Humpty Dumpty had a great fall", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "All the king's horses and all the king's men", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "Helped Humpty smile again!", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 750, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "C" },
+      { "timestampMs": 1950, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "D" },
+      { "timestampMs": 3150, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "E" },
+      { "timestampMs": 4350, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 5550, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "G" },
+      { "timestampMs": 6750, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "A" },
+      { "timestampMs": 7950, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "G" },
+      { "timestampMs": 9150, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "E" },
+      { "timestampMs": 10350, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "C" }
+    ],
+    "melodyAssets": [
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/piano_a4.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_d4.wav",
+      "assets/audio/piano_c4.wav",
+      "assets/audio/piano_e4.wav"
+    ]
+  },
+  {
+    "id": "en_itsy_spider",
+    "language": "english",
+    "titleNative": "Itsy Bitsy Spider",
+    "titleTranslit": null,
+    "bpm": 104,
+    "durationMs": 12000,
+    "themeColorHex": "#00B4A6",
+    "characterId": "kavi",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "The itsy bitsy spider climbed up the spout", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "Down came the rain and washed it out", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "Out came the sun and dried up the rain", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "And the itsy bitsy spider climbed again!", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 700, "laneIndex": 0, "instrumentId": "xylophone", "cueLabel": "Do" },
+      { "timestampMs": 1900, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Re" },
+      { "timestampMs": 3100, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 4300, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 5500, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Fa" },
+      { "timestampMs": 6700, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "So" },
+      { "timestampMs": 7900, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 9100, "laneIndex": 0, "instrumentId": "xylophone", "cueLabel": "Re" },
+      { "timestampMs": 10300, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "Do" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_f5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_c5.wav"
+    ]
+  },
+  {
+    "id": "en_mary_lamb",
+    "language": "english",
+    "titleNative": "Mary Had a Little Lamb",
+    "titleTranslit": null,
+    "bpm": 102,
+    "durationMs": 12000,
+    "themeColorHex": "#FF7052",
+    "characterId": "tara",
+    "isLullaby": true,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "Mary had a little lamb", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "Little lamb, little lamb", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "Mary had a little lamb", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "Its fleece was white as snow", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 750, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 1950, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 3150, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Chime" },
+      { "timestampMs": 4350, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 5550, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 6750, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Ting" },
+      { "timestampMs": 7950, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 9150, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 10350, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Chime" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_d5.wav"
+    ]
+  },
+  {
+    "id": "en_london_bridge",
+    "language": "english",
+    "titleNative": "London Bridge Is Falling Down",
+    "titleTranslit": null,
+    "bpm": 108,
+    "durationMs": 12000,
+    "themeColorHex": "#6366F1",
+    "characterId": "kavi",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "London Bridge is falling down", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "Falling down, falling down", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "London Bridge is falling down", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "My fair lady!", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 700, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "G" },
+      { "timestampMs": 1900, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "A" },
+      { "timestampMs": 3100, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "G" },
+      { "timestampMs": 4300, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "E" },
+      { "timestampMs": 5500, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "D" },
+      { "timestampMs": 6700, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "E" },
+      { "timestampMs": 7900, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "G" },
+      { "timestampMs": 9100, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "D" },
+      { "timestampMs": 10300, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "C" }
+    ],
+    "melodyAssets": [
+      "assets/audio/piano_g4.wav",
+      "assets/audio/piano_a4.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_d4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/piano_c4.wav"
+    ]
   }
 ]
