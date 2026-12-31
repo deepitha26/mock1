@@ -188,5 +188,195 @@
       "assets/audio/xylo_e5.wav",
       "assets/audio/xylo_c5.wav"
     ]
+  },
+  {
+    "id": "ta_kaaka_kaaka",
+    "language": "tamil",
+    "titleNative": "காக்கா காக்கா",
+    "titleTranslit": "Kaaka Kaaka",
+    "bpm": 104,
+    "durationMs": 12000,
+    "themeColorHex": "#FF7052",
+    "characterId": "milo",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "காக்கா காக்கா பறந்து வா", "textTranslit": "Kaaka kaaka parandhu vaa" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "கண்ணுக்கு மை கொண்டு வா", "textTranslit": "Kannukku mai kondu vaa" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "குட்டிப் பாப்பா சிரிக்க வா", "textTranslit": "Kuttip paappaa sirikka vaa" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "கூட சேர்ந்து ஆட வா", "textTranslit": "Kooda serndhu aada vaa" }
+    ],
+    "beatMap": [
+      { "timestampMs": 700, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 1950, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Clink" },
+      { "timestampMs": 3200, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" },
+      { "timestampMs": 4450, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 5700, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 6950, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Tap" },
+      { "timestampMs": 8200, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 9450, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Clink" },
+      { "timestampMs": 10700, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" }
+    ],
+    "melodyAssets": [
+      "assets/audio/piano_c4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_d4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/piano_c4.wav"
+    ]
+  },
+  {
+    "id": "ta_mayil_mayil",
+    "language": "tamil",
+    "titleNative": "மயில் மயில் ஆடுது",
+    "titleTranslit": "Mayil Mayil Aadudhu",
+    "bpm": 108,
+    "durationMs": 12000,
+    "themeColorHex": "#10B981",
+    "characterId": "kavi",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "வண்ண மயில் ஆடுது பார்", "textTranslit": "Vanna mayil aadudhu paar" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "தோகை விரித்து ஆடுது பார்", "textTranslit": "Thogai viriththu aadudhu paar" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "மழையைப் பார்த்து சிரிக்குது பார்", "textTranslit": "Mazhaiyai paarththu sirikkudhu paar" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "மகிழ்ச்சியாய் பாடுது பார்", "textTranslit": "Magizhchiyaai paadudhu paar" }
+    ],
+    "beatMap": [
+      { "timestampMs": 700, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Do" },
+      { "timestampMs": 1900, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 3100, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 4300, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "So" },
+      { "timestampMs": 5500, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "La" },
+      { "timestampMs": 6700, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Chime" },
+      { "timestampMs": 7900, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "So" },
+      { "timestampMs": 9100, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 10300, "laneIndex": 0, "instrumentId": "xylophone", "cueLabel": "Do" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_a5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_c5.wav"
+    ]
+  },
+  {
+    "id": "ta_mazhai_mazhai",
+    "language": "tamil",
+    "titleNative": "மழை வருதே மழை வருதே",
+    "titleTranslit": "Mazhai Varudhe Mazhai Varudhe",
+    "bpm": 100,
+    "durationMs": 12000,
+    "themeColorHex": "#0EA5E9",
+    "characterId": "tara",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "மழை வருதே மழை வருதே", "textTranslit": "Mazhai varudhe mazhai varudhe" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "சின்ன சின்ன துளியாய் வருதே", "textTranslit": "Chinna chinna thuliyaai varudhe" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "காகித கப்பல் விடலாம் வாங்க", "textTranslit": "Kaagidha kappal vidalaam vaanga" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "குடை பிடித்து ஆடலாம் வாங்க", "textTranslit": "Kudai pidiththu aadalaam vaanga" }
+    ],
+    "beatMap": [
+      { "timestampMs": 750, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 2000, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 3250, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 4500, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Chime" },
+      { "timestampMs": 5750, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ting" },
+      { "timestampMs": 7000, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Clink" },
+      { "timestampMs": 8250, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 9500, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 10750, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Ting" }
+    ],
+    "melodyAssets": [
+      "assets/audio/bell_4.wav",
+      "assets/audio/bell_3.wav",
+      "assets/audio/bell_2.wav",
+      "assets/audio/bell_1.wav",
+      "assets/audio/bell_2.wav",
+      "assets/audio/bell_3.wav",
+      "assets/audio/bell_4.wav",
+      "assets/audio/bell_3.wav"
+    ]
+  },
+  {
+    "id": "ta_poonai_kutty",
+    "language": "tamil",
+    "titleNative": "பூனைக் குட்டி பூனைக் குட்டி",
+    "titleTranslit": "Poonai Kutty Poonai Kutty",
+    "bpm": 102,
+    "durationMs": 12000,
+    "themeColorHex": "#F97316",
+    "characterId": "bolo",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "பூனைக் குட்டி பூனைக் குட்டி", "textTranslit": "Poonai kutty poonai kutty" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "மியாவ் மியாவ் சொல்லுதே", "textTranslit": "Meow meow solludhe" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "பால் கிண்ணம் தேடி ஓடுதே", "textTranslit": "Paal kinnam thedi odudhe" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "பட்டுப் போல் உருளுதே", "textTranslit": "Pattup pol uruludhe" }
+    ],
+    "beatMap": [
+      { "timestampMs": 750, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "C" },
+      { "timestampMs": 1950, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "E" },
+      { "timestampMs": 3150, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "G" },
+      { "timestampMs": 4350, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "E" },
+      { "timestampMs": 5550, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "D" },
+      { "timestampMs": 6750, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "G" },
+      { "timestampMs": 7950, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "E" },
+      { "timestampMs": 9150, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "C" },
+      { "timestampMs": 10350, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "A" }
+    ],
+    "melodyAssets": [
+      "assets/audio/piano_c4.wav",
+      "assets/audio/piano_d4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/piano_a4.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_c4.wav"
+    ]
+  },
+  {
+    "id": "ta_kuyil_paattu",
+    "language": "tamil",
+    "titleNative": "குயில் பாட்டு பாடுது",
+    "titleTranslit": "Kuyil Paattu Paadudhu",
+    "bpm": 94,
+    "durationMs": 12000,
+    "themeColorHex": "#8B5CF6",
+    "characterId": "kavi",
+    "isLullaby": true,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "கூ கூ குயிலம்மா", "textTranslit": "Koo koo kuyilammaa" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "இனிமையாய் பாடம்மா", "textTranslit": "Inimaiyaai paadammaa" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "மாங்கனி மரத்திலே", "textTranslit": "Maangani maraththile" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "மகிழ்ந்து நீ ஆடம்மா", "textTranslit": "Magizhndhu nee aadammaa" }
+    ],
+    "beatMap": [
+      { "timestampMs": 800, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 2050, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "So" },
+      { "timestampMs": 3300, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Chime" },
+      { "timestampMs": 4550, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 5800, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 7050, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "Re" },
+      { "timestampMs": 8300, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ting" },
+      { "timestampMs": 9550, "laneIndex": 0, "instrumentId": "xylophone", "cueLabel": "Do" },
+      { "timestampMs": 10800, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Chime" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/bell_3.wav",
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/bell_2.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_c5.wav"
+    ]
   }
 ]

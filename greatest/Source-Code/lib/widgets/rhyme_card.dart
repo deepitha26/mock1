@@ -2,8 +2,11 @@ import 'package:material_ui/material_ui.dart';
 
 import '../core/color_utils.dart';
 import '../core/constants.dart';
+import '../core/enums.dart';
+import '../models/character_companion.dart';
 import '../models/rhyme_progress.dart';
 import '../models/rhyme_song.dart';
+import 'animated_character.dart';
 
 class RhymeCard extends StatelessWidget {
   const RhymeCard({
@@ -13,6 +16,8 @@ class RhymeCard extends StatelessWidget {
     required this.showTransliteration,
     required this.onTap,
     required this.onToggleFavorite,
+    this.character,
+    this.reducedMotion = false,
   });
 
   final RhymeSong song;
@@ -20,6 +25,8 @@ class RhymeCard extends StatelessWidget {
   final bool showTransliteration;
   final VoidCallback onTap;
   final VoidCallback onToggleFavorite;
+  final CharacterCompanion? character;
+  final bool reducedMotion;
 
   @override
   Widget build(BuildContext context) {
@@ -35,19 +42,36 @@ class RhymeCard extends StatelessWidget {
           child: Row(
             children: [
               Container(
-                width: 64,
-                height: 64,
+                width: 68,
+                height: 68,
                 decoration: BoxDecoration(
-                  color: accent.withValues(alpha: 0.16),
-                  borderRadius: BorderRadius.circular(18),
+                  gradient: LinearGradient(
+                    colors: [
+                      accent.withValues(alpha: 0.28),
+                      accent.withValues(alpha: 0.08),
+                    ],
+                    begin: Alignment.topLeft,
+                    end: Alignment.bottomRight,
+                  ),
+                  borderRadius: BorderRadius.circular(20),
+                  border: Border.all(color: accent.withValues(alpha: 0.35)),
                 ),
-                child: Icon(
-                  song.isLullaby ? Icons.bedtime_rounded : Icons.music_note_rounded,
-                  color: accent,
-                  size: 32,
-                ),
+                child: character != null
+                    ? Center(
+                        child: AnimatedCharacter(
+                          character: character!,
+                          mood: CharacterMood.idle,
+                          size: 56,
+                          reducedMotion: reducedMotion,
+                        ),
+                      )
+                    : Icon(
+                        song.isLullaby ? Icons.bedtime_rounded : Icons.music_note_rounded,
+                        color: accent,
+                        size: 32,
+                      ),
               ),
-              const SizedBox(width: 14),
+              const SizedBox(width: 12),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -108,18 +132,26 @@ class RhymeCard extends StatelessWidget {
                   ],
                 ),
               ),
-              SizedBox(
-                width: AppConstants.minTouchTarget,
-                height: AppConstants.minTouchTarget,
-                child: IconButton(
-                  tooltip: progress.isFavorite ? 'Remove favorite' : 'Add favorite',
-                  onPressed: onToggleFavorite,
-                  icon: Icon(
-                    progress.isFavorite ? Icons.favorite_rounded : Icons.favorite_border_rounded,
-                    color: progress.isFavorite ? const Color(0xFFEF4444) : null,
-                    size: 26,
-                  ),
+              IconButton(
+                tooltip: progress.isFavorite ? 'Remove favorite' : 'Add favorite',
+                onPressed: onToggleFavorite,
+                icon: Icon(
+                  progress.isFavorite ? Icons.favorite_rounded : Icons.favorite_border_rounded,
+                  color: progress.isFavorite ? const Color(0xFFEF4444) : null,
+                  size: 24,
                 ),
+              ),
+              const SizedBox(width: 4),
+              FilledButton(
+                style: FilledButton.styleFrom(
+                  backgroundColor: accent,
+                  foregroundColor: Colors.white,
+                  minimumSize: const Size(48, 48),
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+                ),
+                onPressed: onTap,
+                child: const Icon(Icons.play_arrow_rounded, size: 28),
               ),
             ],
           ),

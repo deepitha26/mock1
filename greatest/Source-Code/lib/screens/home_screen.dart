@@ -188,6 +188,8 @@ class HomeScreen extends StatelessWidget {
                 song: song,
                 progress: controller.progressFor(song.id),
                 showTransliteration: controller.settings.showTransliteration,
+                character: controller.characterById(song.characterId),
+                reducedMotion: controller.settings.reducedMotion,
                 onTap: () => controller.openSongInKaraoke(song),
                 onToggleFavorite: () => controller.toggleFavorite(song.id),
               ),
