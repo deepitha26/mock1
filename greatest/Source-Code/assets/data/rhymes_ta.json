@@ -1,0 +1,192 @@
+[
+  {
+    "id": "ta_nila_nila",
+    "language": "tamil",
+    "titleNative": "நிலா நிலா ஓடி வா",
+    "titleTranslit": "Nila Nila Odi Vaa",
+    "bpm": 96,
+    "durationMs": 12000,
+    "themeColorHex": "#6366F1",
+    "characterId": "tara",
+    "isLullaby": true,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "நிலா நிலா ஓடி வா", "textTranslit": "Nila nila odi vaa" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "நில்லாமல் ஓடி வா", "textTranslit": "Nillaamal odi vaa" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "மலை மீது ஏறி வா", "textTranslit": "Malai meedhu yeri vaa" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "மல்லிகை பூ கொண்டு வா", "textTranslit": "Malligai poo kondu vaa" }
+    ],
+    "beatMap": [
+      { "timestampMs": 750, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 2000, "laneIndex": 1, "instrumentId": "mridangam", "cueLabel": "Thom" },
+      { "timestampMs": 3250, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Chime" },
+      { "timestampMs": 4500, "laneIndex": 1, "instrumentId": "mridangam", "cueLabel": "Nam" },
+      { "timestampMs": 5750, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 7000, "laneIndex": 2, "instrumentId": "mridangam", "cueLabel": "Thom" },
+      { "timestampMs": 8250, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ting" },
+      { "timestampMs": 9500, "laneIndex": 0, "instrumentId": "mridangam", "cueLabel": "Nam" },
+      { "timestampMs": 10750, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Chime" }
+    ],
+    "melodyAssets": [
+      "assets/audio/bell_1.wav",
+      "assets/audio/bell_2.wav",
+      "assets/audio/bell_3.wav",
+      "assets/audio/bell_2.wav",
+      "assets/audio/bell_4.wav",
+      "assets/audio/bell_3.wav",
+      "assets/audio/bell_2.wav",
+      "assets/audio/bell_1.wav"
+    ]
+  },
+  {
+    "id": "ta_dosai_amma",
+    "language": "tamil",
+    "titleNative": "தோசை அம்மா தோசை",
+    "titleTranslit": "Dosai Amma Dosai",
+    "bpm": 112,
+    "durationMs": 12000,
+    "themeColorHex": "#F59E0B",
+    "characterId": "milo",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "தோசை அம்மா தோசை", "textTranslit": "Dosai amma dosai" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "அம்மா சுட்ட தோசை", "textTranslit": "Amma sutta dosai" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "அப்பாவுக்கு நாலு தோசை", "textTranslit": "Appaavukku naalu dosai" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "பாப்பாவுக்கு ஒரு தோசை", "textTranslit": "Paappaavukku oru dosai" }
+    ],
+    "beatMap": [
+      { "timestampMs": 650, "laneIndex": 0, "instrumentId": "mridangam", "cueLabel": "Thom" },
+      { "timestampMs": 1800, "laneIndex": 2, "instrumentId": "mridangam", "cueLabel": "Nam" },
+      { "timestampMs": 2950, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" },
+      { "timestampMs": 4100, "laneIndex": 0, "instrumentId": "mridangam", "cueLabel": "Thom" },
+      { "timestampMs": 5250, "laneIndex": 2, "instrumentId": "mridangam", "cueLabel": "Nam" },
+      { "timestampMs": 6400, "laneIndex": 1, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 7550, "laneIndex": 0, "instrumentId": "mridangam", "cueLabel": "Thom" },
+      { "timestampMs": 8700, "laneIndex": 1, "instrumentId": "mridangam", "cueLabel": "Nam" },
+      { "timestampMs": 9850, "laneIndex": 2, "instrumentId": "drum", "cueLabel": "Tap" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_f5.wav",
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_c5.wav"
+    ]
+  },
+  {
+    "id": "ta_kai_veesamma",
+    "language": "tamil",
+    "titleNative": "கை வீசம்மா கை வீசு",
+    "titleTranslit": "Kai Veesamma Kai Veesu",
+    "bpm": 106,
+    "durationMs": 12000,
+    "themeColorHex": "#EC4899",
+    "characterId": "kavi",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "கை வீசம்மா கை வீசு", "textTranslit": "Kai veesamma kai veesu" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "கடைக்கு போகலாம் கை வீசு", "textTranslit": "Kadaikku pogalaam kai veesu" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "மிட்டாய் வாங்கலாம் கை வீசு", "textTranslit": "Mittaai vaangalaam kai veesu" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "மெதுவா திங்கலாம் கை வீசு", "textTranslit": "Medhuvaa thingalaam kai veesu" }
+    ],
+    "beatMap": [
+      { "timestampMs": 700, "laneIndex": 0, "instrumentId": "tambourine", "cueLabel": "Clink" },
+      { "timestampMs": 1900, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Do" },
+      { "timestampMs": 3100, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 4300, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 5500, "laneIndex": 0, "instrumentId": "tambourine", "cueLabel": "Clink" },
+      { "timestampMs": 6700, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "So" },
+      { "timestampMs": 7900, "laneIndex": 1, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 9100, "laneIndex": 0, "instrumentId": "xylophone", "cueLabel": "Re" },
+      { "timestampMs": 10300, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "Do" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_f5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_a5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_f5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_d5.wav"
+    ]
+  },
+  {
+    "id": "ta_aanai_aanai",
+    "language": "tamil",
+    "titleNative": "ஆனை ஆனை",
+    "titleTranslit": "Aanai Aanai",
+    "bpm": 98,
+    "durationMs": 12000,
+    "themeColorHex": "#7B61FF",
+    "characterId": "bolo",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "ஆனை ஆனை அழகர் ஆனை", "textTranslit": "Aanai aanai azhagar aanai" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "அசையும் அசையும் பெரிய ஆனை", "textTranslit": "Asaiyum asaiyum periya aanai" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "தும்பிக்கை ஆட்டும் நல்ல ஆனை", "textTranslit": "Thumbikkai aattum nalla aanai" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "குழந்தைகள் விரும்பும் சின்ன ஆனை", "textTranslit": "Kuzhandhaigal virumbum chinna aanai" }
+    ],
+    "beatMap": [
+      { "timestampMs": 800, "laneIndex": 0, "instrumentId": "mridangam", "cueLabel": "Thom" },
+      { "timestampMs": 2000, "laneIndex": 0, "instrumentId": "mridangam", "cueLabel": "Thom" },
+      { "timestampMs": 3200, "laneIndex": 2, "instrumentId": "mridangam", "cueLabel": "Nam" },
+      { "timestampMs": 4400, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 5600, "laneIndex": 2, "instrumentId": "mridangam", "cueLabel": "Nam" },
+      { "timestampMs": 6800, "laneIndex": 0, "instrumentId": "mridangam", "cueLabel": "Thom" },
+      { "timestampMs": 8000, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" },
+      { "timestampMs": 9200, "laneIndex": 2, "instrumentId": "mridangam", "cueLabel": "Nam" },
+      { "timestampMs": 10400, "laneIndex": 0, "instrumentId": "mridangam", "cueLabel": "Thom" }
+    ],
+    "melodyAssets": [
+      "assets/audio/mridangam_thom.wav",
+      "assets/audio/mridangam_nam.wav",
+      "assets/audio/piano_c4.wav",
+      "assets/audio/piano_d4.wav",
+      "assets/audio/mridangam_thom.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/mridangam_nam.wav"
+    ]
+  },
+  {
+    "id": "ta_eli_mela_eli",
+    "language": "tamil",
+    "titleNative": "எலி மேல எலி",
+    "titleTranslit": "Eli Mela Eli",
+    "bpm": 110,
+    "durationMs": 12000,
+    "themeColorHex": "#00B4A6",
+    "characterId": "kavi",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "எலி மேல எலி குதிக்குதாம்", "textTranslit": "Eli mela eli kudhikkudhaam" },
+      { "startMs": 3000, "endMs": 6000, "textNative": "துள்ளி துள்ளி ஆடுதாம்", "textTranslit": "Thulli thulli aadudhaam" },
+      { "startMs": 6000, "endMs": 9000, "textNative": "சிரித்து சிரித்து பாடுதாம்", "textTranslit": "Siriththu siriththu paadudhaam" },
+      { "startMs": 9000, "endMs": 12000, "textNative": "சந்தோஷமாய் கூடுதாம்", "textTranslit": "Sandhosamaai koodudhaam" }
+    ],
+    "beatMap": [
+      { "timestampMs": 650, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Do" },
+      { "timestampMs": 1800, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 2950, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Tap" },
+      { "timestampMs": 4100, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "So" },
+      { "timestampMs": 5250, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Fa" },
+      { "timestampMs": 6400, "laneIndex": 0, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 7550, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 8700, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "Re" },
+      { "timestampMs": 9850, "laneIndex": 0, "instrumentId": "xylophone", "cueLabel": "Do" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_a5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_d5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_c5.wav"
+    ]
+  }
+]

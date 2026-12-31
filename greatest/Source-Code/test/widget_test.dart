@@ -1,13 +1,105 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
-import 'package:rainwater_calculator/app.dart';
+import 'package:rhymes_and_rhythms/app.dart';
+import 'package:rhymes_and_rhythms/core/enums.dart';
+import 'package:rhymes_and_rhythms/providers/app_controller.dart';
+import 'package:rhymes_and_rhythms/repositories/repositories.dart';
+import 'package:rhymes_and_rhythms/services/audio_service.dart';
+import 'package:rhymes_and_rhythms/services/storage_service.dart';
+
+Future<AppController> _createInitializedController(NoopAudioService audio) async {
+  final store = InMemoryStore();
+  final controller = AppController(
+    rhymeRepository: RhymeRepository(),
+    characterRepository: CharacterRepository(),
+    instrumentRepository: InstrumentRepository(),
+    progressRepository: ProgressRepository(StorageService(store)),
+    audioService: audio,
+  );
+  await controller.initialize();
+  return controller;
+}
 
 void main() {
-  testWidgets('App shell renders navigation', (tester) async {
-    await tester.pumpWidget(const RainWaterApp());
-    expect(find.text('RainWater'), findsOneWidget);
-    expect(find.text('Calculate'), findsOneWidget);
-    expect(find.text('History'), findsOneWidget);
-    expect(find.text('Guide'), findsOneWidget);
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  testWidgets('Loads bundled bilingual catalog and renders 4-tab shell', (tester) async {
+    final audio = NoopAudioService();
+    final controller = await _createInitializedController(audio);
+
+    expect(controller.songs.length, 10);
+    expect(controller.songs.where((s) => s.language == RhymeLanguage.english).length, 5);
+    expect(controller.songs.where((s) => s.language == RhymeLanguage.tamil).length, 5);
+    expect(controller.characters.length, 4);
+    expect(controller.instruments.length, 6);
+    expect(controller.instruments.fold<int>(0, (sum, i) => sum + i.notes.length), 22);
+
+    await tester.pumpWidget(RhymesAndRhythmsApp(controller: controller));
+    await tester.pump();
+
+    expect(find.text('Rhymes'), findsOneWidget);
+    expect(find.text('Sing'), findsOneWidget);
+    expect(find.text('Play'), findsOneWidget);
+    expect(find.text('Games'), findsOneWidget);
+    expect(find.text('Nursery Rhymes (10)'), findsOneWidget);
+  });
+
+  testWidgets('Filters Tamil/English songs and toggles favorites', (tester) async {
+    final audio = NoopAudioService();
+    final controller = await _createInitializedController(audio);
+
+    await tester.pumpWidget(RhymesAndRhythmsApp(controller: controller));
+    await tester.pump();
+
+    controller.setFilter(LanguageFilter.tamil);
+    await tester.pump();
+    expect(find.text('Nursery Rhymes (5)'), findsOneWidget);
+    expect(find.text('நிலா நிலா ஓடி வா'), findsOneWidget);
+
+    await controller.toggleFavorite('ta_nila_nila');
+    controller.setFilter(LanguageFilter.favorites);
+    await tester.pump();
+    expect(find.text('Nursery Rhymes (1)'), findsOneWidget);
+  });
+
+  testWidgets('Character tap reacts and instrument pad triggers audio & progress', (tester) async {
+    final audio = NoopAudioService();
+    final controller = await _createInitializedController(audio);
+
+    await tester.pumpWidget(RhymesAndRhythmsApp(controller: controller));
+    await tester.pump();
+
+    await controller.tapCharacter();
+    expect(controller.characterMood, CharacterMood.tapReact);
+    expect(audio.playedAssets, isNotEmpty);
+
+    await tester.tap(find.text('Play'));
+    await tester.pump();
+    expect(find.text('Play Instruments'), findsOneWidget);
+
+    await tester.tap(find.text('Boom'));
+    await tester.pump();
+    expect(controller.playedInstruments, contains('drum'));
+    expect(audio.playedAssets, contains('assets/audio/drum_boom.wav'));
+  });
+
+  testWidgets('Sing and Games tabs render cleanly', (tester) async {
+    final audio = NoopAudioService();
+    final controller = await _createInitializedController(audio);
+
+    await tester.pumpWidget(RhymesAndRhythmsApp(controller: controller));
+    await tester.pump();
+
+    await tester.tap(find.text('Sing'));
+    await tester.pump();
+    expect(find.text('Sing-Along'), findsOneWidget);
+    expect(find.text('Sing!'), findsOneWidget);
+
+    await tester.tap(find.text('Games'));
+    await tester.pump();
+    expect(find.text('Rhythm Games'), findsOneWidget);
+    expect(find.text('Beat Party'), findsOneWidget);
+    expect(find.text('Copy Beat'), findsOneWidget);
   });
 }

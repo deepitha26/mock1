@@ -1,0 +1,192 @@
+[
+  {
+    "id": "en_twinkle",
+    "language": "english",
+    "titleNative": "Twinkle Twinkle Little Star",
+    "titleTranslit": null,
+    "bpm": 96,
+    "durationMs": 12000,
+    "themeColorHex": "#4F46E5",
+    "characterId": "tara",
+    "isLullaby": true,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "Twinkle, twinkle, little star", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "How I wonder what you are", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "Up above the world so high", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "Like a diamond in the sky", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 750, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 2000, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 3250, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Chime" },
+      { "timestampMs": 4500, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 5750, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 7000, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Ting" },
+      { "timestampMs": 8250, "laneIndex": 1, "instrumentId": "bells", "cueLabel": "Ling" },
+      { "timestampMs": 9500, "laneIndex": 0, "instrumentId": "bells", "cueLabel": "Ding" },
+      { "timestampMs": 10750, "laneIndex": 2, "instrumentId": "bells", "cueLabel": "Ting" }
+    ],
+    "melodyAssets": [
+      "assets/audio/bell_1.wav",
+      "assets/audio/bell_1.wav",
+      "assets/audio/bell_3.wav",
+      "assets/audio/bell_3.wav",
+      "assets/audio/bell_4.wav",
+      "assets/audio/bell_4.wav",
+      "assets/audio/bell_3.wav",
+      "assets/audio/bell_2.wav"
+    ]
+  },
+  {
+    "id": "en_old_macdonald",
+    "language": "english",
+    "titleNative": "Old MacDonald Had a Farm",
+    "titleTranslit": null,
+    "bpm": 108,
+    "durationMs": 12000,
+    "themeColorHex": "#16A34A",
+    "characterId": "milo",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "Old MacDonald had a farm", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "E-I-E-I-O!", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "And on that farm he had a cow", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "With a moo-moo here and there", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 700, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 1900, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" },
+      { "timestampMs": 3100, "laneIndex": 2, "instrumentId": "drum", "cueLabel": "Tap" },
+      { "timestampMs": 4300, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 5500, "laneIndex": 2, "instrumentId": "drum", "cueLabel": "Tap" },
+      { "timestampMs": 6700, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" },
+      { "timestampMs": 7900, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 9100, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" },
+      { "timestampMs": 10300, "laneIndex": 2, "instrumentId": "drum", "cueLabel": "Tap" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/piano_g4.wav",
+      "assets/audio/xylo_a5.wav",
+      "assets/audio/xylo_a5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_e5.wav"
+    ]
+  },
+  {
+    "id": "en_happy_clap",
+    "language": "english",
+    "titleNative": "If You're Happy and You Know It",
+    "titleTranslit": null,
+    "bpm": 116,
+    "durationMs": 12000,
+    "themeColorHex": "#F97316",
+    "characterId": "milo",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "If you're happy and you know it, clap!", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "Clap, clap, smile and tap along", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "If you're happy and you know it, stomp!", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "Jump up high and sing hooray!", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 650, "laneIndex": 0, "instrumentId": "tambourine", "cueLabel": "Clink" },
+      { "timestampMs": 1750, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 2850, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Dhom" },
+      { "timestampMs": 4000, "laneIndex": 0, "instrumentId": "tambourine", "cueLabel": "Clink" },
+      { "timestampMs": 5200, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 6400, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 7600, "laneIndex": 0, "instrumentId": "drum", "cueLabel": "Boom" },
+      { "timestampMs": 8800, "laneIndex": 2, "instrumentId": "tambourine", "cueLabel": "Shake" },
+      { "timestampMs": 10000, "laneIndex": 1, "instrumentId": "drum", "cueLabel": "Tap" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_e5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_a5.wav",
+      "assets/audio/tamb_tap.wav",
+      "assets/audio/tamb_tap.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_e5.wav"
+    ]
+  },
+  {
+    "id": "en_row_boat",
+    "language": "english",
+    "titleNative": "Row, Row, Row Your Boat",
+    "titleTranslit": null,
+    "bpm": 92,
+    "durationMs": 12000,
+    "themeColorHex": "#0EA5E9",
+    "characterId": "kavi",
+    "isLullaby": true,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "Row, row, row your boat", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "Gently down the stream", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "Merrily, merrily, merrily, merrily", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "Life is but a dream", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 800, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "C" },
+      { "timestampMs": 2050, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "D" },
+      { "timestampMs": 3300, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "E" },
+      { "timestampMs": 4550, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "G" },
+      { "timestampMs": 5800, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "C" },
+      { "timestampMs": 7050, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "E" },
+      { "timestampMs": 8300, "laneIndex": 1, "instrumentId": "piano", "cueLabel": "G" },
+      { "timestampMs": 9550, "laneIndex": 0, "instrumentId": "piano", "cueLabel": "A" },
+      { "timestampMs": 10800, "laneIndex": 2, "instrumentId": "piano", "cueLabel": "C" }
+    ],
+    "melodyAssets": [
+      "assets/audio/piano_c4.wav",
+      "assets/audio/piano_c4.wav",
+      "assets/audio/piano_d4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_d4.wav",
+      "assets/audio/piano_e4.wav",
+      "assets/audio/piano_g4.wav"
+    ]
+  },
+  {
+    "id": "en_baa_sheep",
+    "language": "english",
+    "titleNative": "Baa, Baa, Black Sheep",
+    "titleTranslit": null,
+    "bpm": 100,
+    "durationMs": 12000,
+    "themeColorHex": "#8B5CF6",
+    "characterId": "bolo",
+    "isLullaby": false,
+    "lyrics": [
+      { "startMs": 0, "endMs": 3000, "textNative": "Baa, baa, black sheep", "textTranslit": null },
+      { "startMs": 3000, "endMs": 6000, "textNative": "Have you any wool?", "textTranslit": null },
+      { "startMs": 6000, "endMs": 9000, "textNative": "Yes sir, yes sir", "textTranslit": null },
+      { "startMs": 9000, "endMs": 12000, "textNative": "Three bags full!", "textTranslit": null }
+    ],
+    "beatMap": [
+      { "timestampMs": 750, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Do" },
+      { "timestampMs": 1950, "laneIndex": 0, "instrumentId": "xylophone", "cueLabel": "Re" },
+      { "timestampMs": 3150, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 4350, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "So" },
+      { "timestampMs": 5550, "laneIndex": 0, "instrumentId": "xylophone", "cueLabel": "Fa" },
+      { "timestampMs": 6750, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "Mi" },
+      { "timestampMs": 7950, "laneIndex": 1, "instrumentId": "xylophone", "cueLabel": "Re" },
+      { "timestampMs": 9150, "laneIndex": 0, "instrumentId": "xylophone", "cueLabel": "Do" },
+      { "timestampMs": 10350, "laneIndex": 2, "instrumentId": "xylophone", "cueLabel": "La" }
+    ],
+    "melodyAssets": [
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_c5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_a5.wav",
+      "assets/audio/xylo_a5.wav",
+      "assets/audio/xylo_g5.wav",
+      "assets/audio/xylo_f5.wav"
+    ]
+  }
+]

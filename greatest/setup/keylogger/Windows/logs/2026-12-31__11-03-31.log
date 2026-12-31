@@ -21,3 +21,7 @@ git_pull_origin_main_--allow-unrelated-histories_--no-rebase_--no-edit
 go[BACKSPACE]it_push_-u_origin_main
 [LSHIFT]Define_[LSHIFT]Rhymes[LSHIFT]And[LSHIFT]Rhythms_as_a_[LSHIFT]Playfull_nursery_rhyme_app_for_toddlers_[LSHIFT].[LSHIFT]Plan_interactive_characters,instrument_sounds,[LSHIFT]Tamil_and_[LSHIFT]English_songs,karoake_and_rhythm_games.[LSHIFT]Set_measurable_acceptance_criteru[BACKSPACE]ia_for_each_milestone.
 yes
+git_git_add_.
+git_commit_-m[RSHIFT]'[LSHIFT]D[BACKSPACE][LSHIFT]Second_prompt_changes[RSHIFT]'
+git_push
+[LSHIFT]Create_a_modular_flutter_project_with_screens,widgets,models,audio_services,repositories_and_bundk[BACKSPACE]led_assets.[LSHIFT]Use_compatible_dependencies_ab[BACKSPACE]nd_local_persistence;avoid_paid_services_and_unneccessary_accounts

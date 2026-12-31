@@ -1,0 +1,54 @@
+[
+  {
+    "id": "kavi",
+    "nameEn": "Kavi",
+    "nameTa": "கவி",
+    "speciesEn": "Peacock",
+    "speciesTa": "மயில்",
+    "colorHex": "#00B4A6",
+    "accentHex": "#FFB703",
+    "favoriteInstrumentId": "xylophone",
+    "greetingEn": "Let's dance and sing together!",
+    "greetingTa": "வாங்க, ஆடிப் பாடுவோம்!",
+    "soundAsset": "assets/audio/xylo_g5.wav"
+  },
+  {
+    "id": "milo",
+    "nameEn": "Milo",
+    "nameTa": "மைலோ",
+    "speciesEn": "Monkey",
+    "speciesTa": "குரங்கு",
+    "colorHex": "#FF7052",
+    "accentHex": "#FFD166",
+    "favoriteInstrumentId": "drum",
+    "greetingEn": "Tap the beat with me!",
+    "greetingTa": "என்னோடு தாளம் தட்டுங்க!",
+    "soundAsset": "assets/audio/drum_mid.wav"
+  },
+  {
+    "id": "bolo",
+    "nameEn": "Bolo",
+    "nameTa": "போலோ",
+    "speciesEn": "Elephant",
+    "speciesTa": "யானை",
+    "colorHex": "#7B61FF",
+    "accentHex": "#4CC9F0",
+    "favoriteInstrumentId": "mridangam",
+    "greetingEn": "Stomp and play the mridangam!",
+    "greetingTa": "மிருதங்கம் வாசிக்கலாம்!",
+    "soundAsset": "assets/audio/mridangam_thom.wav"
+  },
+  {
+    "id": "tara",
+    "nameEn": "Tara",
+    "nameTa": "தாரா",
+    "speciesEn": "Firefly",
+    "speciesTa": "மின்மினி",
+    "colorHex": "#FFB703",
+    "accentHex": "#FF8FA3",
+    "favoriteInstrumentId": "bells",
+    "greetingEn": "Twinkle softly like a star!",
+    "greetingTa": "நட்சத்திரம் போல் மின்னலாம்!",
+    "soundAsset": "assets/audio/bell_3.wav"
+  }
+]

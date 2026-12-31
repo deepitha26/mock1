@@ -1,50 +1,72 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'screens/calculator_screen.dart';
-import 'screens/dashboard_screen.dart';
-import 'screens/guide_screen.dart';
-import 'screens/history_screen.dart';
+import 'core/constants.dart';
+import 'providers/app_controller.dart';
+import 'screens/home_screen.dart';
+import 'screens/instruments_screen.dart';
+import 'screens/karaoke_screen.dart';
+import 'screens/rhythm_games_screen.dart';
 import 'theme/app_theme.dart';
 
-class RainWaterApp extends StatefulWidget {
-  const RainWaterApp({super.key});
+class RhymesAndRhythmsApp extends StatelessWidget {
+  const RhymesAndRhythmsApp({super.key, required this.controller});
 
-  @override
-  State<RainWaterApp> createState() => _RainWaterAppState();
-}
-
-class _RainWaterAppState extends State<RainWaterApp> {
-  final ThemeMode _themeMode = ThemeMode.system;
-  int _selectedIndex = 0;
+  final AppController controller;
 
   @override
   Widget build(BuildContext context) {
-    final destinations = <Widget>[
-      DashboardScreen(onCalculate: () => setState(() => _selectedIndex = 1)),
-      const CalculatorScreen(),
-      const HistoryScreen(),
-      const GuideScreen(),
-    ];
+    return ListenableBuilder(
+      listenable: controller,
+      builder: (context, _) {
+        final destinations = <Widget>[
+          HomeScreen(controller: controller),
+          KaraokeScreen(controller: controller),
+          InstrumentsScreen(controller: controller),
+          RhythmGamesScreen(controller: controller),
+        ];
 
-    return MaterialApp(
-      title: 'RainWater Calculator',
-      debugShowCheckedModeBanner: false,
-      theme: AppTheme.light,
-      darkTheme: AppTheme.dark,
-      themeMode: _themeMode,
-      home: Scaffold(
-        body: IndexedStack(index: _selectedIndex, children: destinations),
-        bottomNavigationBar: NavigationBar(
-          selectedIndex: _selectedIndex,
-          onDestinationSelected: (index) => setState(() => _selectedIndex = index),
-          destinations: const [
-            NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: 'Home'),
-            NavigationDestination(icon: Icon(Icons.calculate_outlined), selectedIcon: Icon(Icons.calculate), label: 'Calculate'),
-            NavigationDestination(icon: Icon(Icons.history_outlined), selectedIcon: Icon(Icons.history), label: 'History'),
-            NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: 'Guide'),
-          ],
-        ),
-      ),
+        return MaterialApp(
+          title: AppConstants.appName,
+          debugShowCheckedModeBanner: false,
+          theme: AppTheme.light,
+          darkTheme: AppTheme.dark,
+          themeMode: controller.settings.themeMode,
+          home: Scaffold(
+            body: controller.isLoaded
+                ? IndexedStack(
+                    index: controller.selectedTabIndex,
+                    children: destinations,
+                  )
+                : const Center(child: CircularProgressIndicator()),
+            bottomNavigationBar: NavigationBar(
+              selectedIndex: controller.selectedTabIndex,
+              onDestinationSelected: controller.selectTab,
+              destinations: const [
+                NavigationDestination(
+                  icon: Icon(Icons.music_note_outlined),
+                  selectedIcon: Icon(Icons.music_note_rounded),
+                  label: 'Rhymes',
+                ),
+                NavigationDestination(
+                  icon: Icon(Icons.mic_none_outlined),
+                  selectedIcon: Icon(Icons.mic_rounded),
+                  label: 'Sing',
+                ),
+                NavigationDestination(
+                  icon: Icon(Icons.piano_outlined),
+                  selectedIcon: Icon(Icons.piano_rounded),
+                  label: 'Play',
+                ),
+                NavigationDestination(
+                  icon: Icon(Icons.sports_esports_outlined),
+                  selectedIcon: Icon(Icons.sports_esports_rounded),
+                  label: 'Games',
+                ),
+              ],
+            ),
+          ),
+        );
+      },
     );
   }
 }

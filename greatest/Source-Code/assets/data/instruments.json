@@ -1,0 +1,84 @@
+[
+  {
+    "id": "drum",
+    "nameEn": "Drum",
+    "nameTa": "மேளம்",
+    "kind": "percussion",
+    "colorHex": "#FF7052",
+    "iconName": "album",
+    "notes": [
+      { "id": "drum_boom", "label": "Boom", "frequencyHz": 95.0, "colorHex": "#FF595E", "assetPath": "assets/audio/drum_boom.wav" },
+      { "id": "drum_mid", "label": "Dhom", "frequencyHz": 150.0, "colorHex": "#FF924C", "assetPath": "assets/audio/drum_mid.wav" },
+      { "id": "drum_rim", "label": "Tap", "frequencyHz": 340.0, "colorHex": "#FFCA3A", "assetPath": "assets/audio/drum_rim.wav" }
+    ]
+  },
+  {
+    "id": "xylophone",
+    "nameEn": "Xylophone",
+    "nameTa": "சைலோபோன்",
+    "kind": "melodic",
+    "colorHex": "#00B4A6",
+    "iconName": "graphic_eq",
+    "notes": [
+      { "id": "xylo_c5", "label": "Do", "frequencyHz": 523.25, "colorHex": "#FF595E", "assetPath": "assets/audio/xylo_c5.wav" },
+      { "id": "xylo_d5", "label": "Re", "frequencyHz": 587.33, "colorHex": "#FF924C", "assetPath": "assets/audio/xylo_d5.wav" },
+      { "id": "xylo_e5", "label": "Mi", "frequencyHz": 659.25, "colorHex": "#FFCA3A", "assetPath": "assets/audio/xylo_e5.wav" },
+      { "id": "xylo_f5", "label": "Fa", "frequencyHz": 698.46, "colorHex": "#8AC926", "assetPath": "assets/audio/xylo_f5.wav" },
+      { "id": "xylo_g5", "label": "So", "frequencyHz": 783.99, "colorHex": "#1982C4", "assetPath": "assets/audio/xylo_g5.wav" },
+      { "id": "xylo_a5", "label": "La", "frequencyHz": 880.00, "colorHex": "#6A4C93", "assetPath": "assets/audio/xylo_a5.wav" }
+    ]
+  },
+  {
+    "id": "bells",
+    "nameEn": "Bells",
+    "nameTa": "மணி",
+    "kind": "melodic",
+    "colorHex": "#FFB703",
+    "iconName": "notifications_active",
+    "notes": [
+      { "id": "bell_1", "label": "Ding", "frequencyHz": 587.33, "colorHex": "#FFB703", "assetPath": "assets/audio/bell_1.wav" },
+      { "id": "bell_2", "label": "Ling", "frequencyHz": 659.25, "colorHex": "#FB8500", "assetPath": "assets/audio/bell_2.wav" },
+      { "id": "bell_3", "label": "Chime", "frequencyHz": 783.99, "colorHex": "#219EBC", "assetPath": "assets/audio/bell_3.wav" },
+      { "id": "bell_4", "label": "Ting", "frequencyHz": 1046.50, "colorHex": "#8ECAE6", "assetPath": "assets/audio/bell_4.wav" }
+    ]
+  },
+  {
+    "id": "tambourine",
+    "nameEn": "Tambourine",
+    "nameTa": "கஞ்சிரா",
+    "kind": "percussion",
+    "colorHex": "#EC4899",
+    "iconName": "blur_circular",
+    "notes": [
+      { "id": "tamb_tap", "label": "Clink", "frequencyHz": 3400.0, "colorHex": "#F472B6", "assetPath": "assets/audio/tamb_tap.wav" },
+      { "id": "tamb_shake", "label": "Shake", "frequencyHz": 4200.0, "colorHex": "#FB7185", "assetPath": "assets/audio/tamb_shake.wav" }
+    ]
+  },
+  {
+    "id": "piano",
+    "nameEn": "Piano",
+    "nameTa": "பியானோ",
+    "kind": "melodic",
+    "colorHex": "#3B82F6",
+    "iconName": "piano",
+    "notes": [
+      { "id": "piano_c4", "label": "C", "frequencyHz": 261.63, "colorHex": "#60A5FA", "assetPath": "assets/audio/piano_c4.wav" },
+      { "id": "piano_d4", "label": "D", "frequencyHz": 293.66, "colorHex": "#818CF8", "assetPath": "assets/audio/piano_d4.wav" },
+      { "id": "piano_e4", "label": "E", "frequencyHz": 329.63, "colorHex": "#A78BFA", "assetPath": "assets/audio/piano_e4.wav" },
+      { "id": "piano_g4", "label": "G", "frequencyHz": 392.00, "colorHex": "#34D399", "assetPath": "assets/audio/piano_g4.wav" },
+      { "id": "piano_a4", "label": "A", "frequencyHz": 440.00, "colorHex": "#FBBF24", "assetPath": "assets/audio/piano_a4.wav" }
+    ]
+  },
+  {
+    "id": "mridangam",
+    "nameEn": "Mridangam",
+    "nameTa": "மிருதங்கம்",
+    "kind": "percussion",
+    "colorHex": "#7B61FF",
+    "iconName": "music_note",
+    "notes": [
+      { "id": "mridangam_thom", "label": "Thom", "frequencyHz": 110.0, "colorHex": "#7B61FF", "assetPath": "assets/audio/mridangam_thom.wav" },
+      { "id": "mridangam_nam", "label": "Nam", "frequencyHz": 360.0, "colorHex": "#A855F7", "assetPath": "assets/audio/mridangam_nam.wav" }
+    ]
+  }
+]
