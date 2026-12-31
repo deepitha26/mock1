@@ -163,6 +163,22 @@ class AppController extends ChangeNotifier {
     notifyListeners();
   }
 
+  void nextSong() {
+    if (_songs.isEmpty) return;
+    final currentIdx = _songs.indexWhere((s) => s.id == _activeSongId);
+    final nextIdx = currentIdx < 0 ? 0 : (currentIdx + 1) % _songs.length;
+    _activeSongId = _songs[nextIdx].id;
+    notifyListeners();
+  }
+
+  void previousSong() {
+    if (_songs.isEmpty) return;
+    final currentIdx = _songs.indexWhere((s) => s.id == _activeSongId);
+    final prevIdx = currentIdx <= 0 ? _songs.length - 1 : currentIdx - 1;
+    _activeSongId = _songs[prevIdx].id;
+    notifyListeners();
+  }
+
   Future<void> selectCharacter(String characterId) async {
     _settings = _settings.copyWith(selectedCharacterId: characterId);
     notifyListeners();

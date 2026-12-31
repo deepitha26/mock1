@@ -96,12 +96,20 @@ class _KaraokeScreenState extends State<KaraokeScreen> {
     }
   }
 
-  void _replay() {
+  void _stop() {
     _ticker?.cancel();
     _lastMelodyIndex = -1;
     _clock?.reset();
+    widget.controller.audioService.stopAll();
     widget.controller.setCharacterMood(CharacterMood.idle);
     setState(() {});
+  }
+
+  void _replay(RhymeSong song) {
+    _ticker?.cancel();
+    _lastMelodyIndex = -1;
+    _clock?.reset();
+    _togglePlay(song);
   }
 
   void _setSpeed(double speed) {
@@ -228,28 +236,63 @@ class _KaraokeScreenState extends State<KaraokeScreen> {
             ),
           ),
           const SizedBox(height: 10),
-          Row(
-            mainAxisAlignment: MainAxisAlignment.center,
+          Wrap(
+            alignment: WrapAlignment.center,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            spacing: 10,
+            runSpacing: 10,
             children: [
               SizedBox(
                 width: AppConstants.minTouchTarget,
                 height: AppConstants.minTouchTarget,
                 child: IconButton.filledTonal(
-                  tooltip: 'Replay',
-                  onPressed: _replay,
-                  icon: const Icon(Icons.replay_rounded, size: 28),
+                  tooltip: 'Previous',
+                  onPressed: () {
+                    _stop();
+                    widget.controller.previousSong();
+                  },
+                  icon: const Icon(Icons.skip_previous_rounded, size: 28),
                 ),
               ),
-              const SizedBox(width: 16),
+              SizedBox(
+                width: AppConstants.minTouchTarget,
+                height: AppConstants.minTouchTarget,
+                child: IconButton.filledTonal(
+                  tooltip: 'Stop',
+                  onPressed: _stop,
+                  icon: const Icon(Icons.stop_rounded, size: 28),
+                ),
+              ),
               FilledButton.icon(
                 style: FilledButton.styleFrom(
                   backgroundColor: accent,
                   foregroundColor: Colors.white,
-                  padding: const EdgeInsets.symmetric(horizontal: 28, vertical: 16),
+                  padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
                 ),
                 onPressed: () => _togglePlay(song),
                 icon: Icon(clock.isPlaying ? Icons.pause_rounded : Icons.play_arrow_rounded, size: 30),
-                label: Text(clock.isPlaying ? 'Pause' : 'Sing!'),
+                label: Text(clock.isPlaying ? 'Pause' : 'Play'),
+              ),
+              SizedBox(
+                width: AppConstants.minTouchTarget,
+                height: AppConstants.minTouchTarget,
+                child: IconButton.filledTonal(
+                  tooltip: 'Replay',
+                  onPressed: () => _replay(song),
+                  icon: const Icon(Icons.replay_rounded, size: 28),
+                ),
+              ),
+              SizedBox(
+                width: AppConstants.minTouchTarget,
+                height: AppConstants.minTouchTarget,
+                child: IconButton.filledTonal(
+                  tooltip: 'Next',
+                  onPressed: () {
+                    _stop();
+                    widget.controller.nextSong();
+                  },
+                  icon: const Icon(Icons.skip_next_rounded, size: 28),
+                ),
               ),
             ],
           ),

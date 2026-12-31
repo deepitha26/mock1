@@ -127,7 +127,19 @@ void main() {
     await tester.tap(find.text('Sing'));
     await tester.pump();
     expect(find.text('Sing-Along'), findsOneWidget);
-    expect(find.text('Sing!'), findsOneWidget);
+    expect(find.text('Play'), findsWidgets);
+    expect(find.byTooltip('Stop'), findsOneWidget);
+    expect(find.byTooltip('Replay'), findsOneWidget);
+    expect(find.byTooltip('Next'), findsOneWidget);
+    expect(find.byTooltip('Previous'), findsOneWidget);
+
+    final firstTitle = controller.activeSong!.titleNative;
+    await tester.tap(find.byTooltip('Next'));
+    await tester.pump();
+    expect(controller.activeSong!.titleNative, isNot(firstTitle));
+    await tester.tap(find.byTooltip('Previous'));
+    await tester.pump();
+    expect(controller.activeSong!.titleNative, firstTitle);
 
     await tester.tap(find.text('Games'));
     await tester.pump();
