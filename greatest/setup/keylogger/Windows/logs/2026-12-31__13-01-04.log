@@ -8,3 +8,13 @@ git_commit_-m[RSHIFT]'sixth_prompy[BACKSPACE]t[RSHIFT]'
 git_push
 [LSHIFT][LSHIFT]Create_an_english_rhymes_section_with_10_popular_english_nursery_rhymes.display_each_song_with_an_attractive_picture_and_play_button
 git_add_.
+git_commit_-m[RSHIFT]'seventh_prompt[RSHIFT]'
+git_push
+[LSHIFT]Add_play_[BACKSPACE],pause,stop,replay,next_[BACKSPACE]_and_previous_buttond[BACKSPACE]s_for_every_rhyme.[LSHIFT]Make_sure_the_songs_have_actual_playable_audio_and_lyrics
+git_add_.
+git_commit_-m_
+git_commit_-m[RSHIFT]'eight_prompt[RSHIFT]'
+git_push
+
+
+[LSHIFT]Displaysong_[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]_song_lyrics_while_the_music_is_playing_[BACKSPACE].[LSHIFT]Highlight_each_word_or_linr[BACKSPACE]e_according_to_the_song_timing_so_children_can_sing_along

@@ -134,12 +134,22 @@ void main() {
     expect(find.byTooltip('Previous'), findsOneWidget);
 
     final firstTitle = controller.activeSong!.titleNative;
+    await tester.ensureVisible(find.byTooltip('Next'));
     await tester.tap(find.byTooltip('Next'));
     await tester.pump();
     expect(controller.activeSong!.titleNative, isNot(firstTitle));
+    await tester.ensureVisible(find.byTooltip('Previous'));
     await tester.tap(find.byTooltip('Previous'));
     await tester.pump();
     expect(controller.activeSong!.titleNative, firstTitle);
+
+    // Play advances lyrics and triggers audio
+    await tester.ensureVisible(find.text('Play').first);
+    await tester.tap(find.text('Play').first);
+    await tester.pump(const Duration(milliseconds: 200));
+    expect(audio.playedAssets, isNotEmpty);
+    await tester.tap(find.byTooltip('Stop'));
+    await tester.pump();
 
     await tester.tap(find.text('Games'));
     await tester.pump();

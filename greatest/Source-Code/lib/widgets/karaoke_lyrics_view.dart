@@ -2,7 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../models/rhyme_song.dart';
 
-class KaraokeLyricsView extends StatelessWidget {
+class KaraokeLyricsView extends StatefulWidget {
   const KaraokeLyricsView({
     super.key,
     required this.song,
@@ -19,33 +19,62 @@ class KaraokeLyricsView extends StatelessWidget {
   final ValueChanged<LyricLine> onLineTap;
 
   @override
+  State<KaraokeLyricsView> createState() => _KaraokeLyricsViewState();
+}
+
+class _KaraokeLyricsViewState extends State<KaraokeLyricsView> {
+  int _lastActiveIdx = -1;
+  final Map<int, GlobalKey> _lineKeys = {};
+
+  @override
+  void didUpdateWidget(covariant KaraokeLyricsView oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    final activeIdx = widget.song.activeLineIndexAt(widget.positionMs);
+    if (activeIdx != _lastActiveIdx && activeIdx >= 0) {
+      _lastActiveIdx = activeIdx;
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        final ctx = _lineKeys[activeIdx]?.currentContext;
+        if (ctx != null) {
+          Scrollable.ensureVisible(
+            ctx,
+            duration: const Duration(milliseconds: 260),
+            alignment: 0.35,
+          );
+        }
+      });
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
-    final activeIdx = song.activeLineIndexAt(positionMs);
+    final activeIdx = widget.song.activeLineIndexAt(widget.positionMs);
     final theme = Theme.of(context);
 
     return ListView.separated(
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
-      itemCount: song.lyrics.length,
+      itemCount: widget.song.lyrics.length,
       separatorBuilder: (_, _) => const SizedBox(height: 10),
       itemBuilder: (context, idx) {
-        final line = song.lyrics[idx];
+        final line = widget.song.lyrics[idx];
         final isActive = idx == activeIdx;
         final words = line.resolvedWords;
+        final key = _lineKeys.putIfAbsent(idx, GlobalKey.new);
 
         return InkWell(
+          key: key,
           borderRadius: BorderRadius.circular(18),
-          onTap: () => onLineTap(line),
+          onTap: () => widget.onLineTap(line),
           child: AnimatedContainer(
             duration: const Duration(milliseconds: 180),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
             decoration: BoxDecoration(
               color: isActive
-                  ? accentColor.withValues(alpha: 0.16)
+                  ? widget.accentColor.withValues(alpha: 0.16)
                   : theme.colorScheme.surface,
               borderRadius: BorderRadius.circular(18),
               border: Border.all(
-                color: isActive ? accentColor : theme.colorScheme.outlineVariant,
+                color: isActive ? widget.accentColor : theme.colorScheme.outlineVariant,
                 width: isActive ? 2 : 1,
               ),
             ),
@@ -61,13 +90,14 @@ class KaraokeLyricsView extends StatelessWidget {
                       _WordChip(
                         word: word,
                         isCurrentLine: isActive,
-                        isHighlighted:
-                            isActive && positionMs >= word.startMs && positionMs < word.endMs,
-                        accentColor: accentColor,
+                        isHighlighted: isActive &&
+                            widget.positionMs >= word.startMs &&
+                            widget.positionMs < word.endMs,
+                        accentColor: widget.accentColor,
                       ),
                   ],
                 ),
-                if (showTransliteration && line.textTranslit != null) ...[
+                if (widget.showTransliteration && line.textTranslit != null) ...[
                   const SizedBox(height: 6),
                   Text(
                     line.textTranslit!,
