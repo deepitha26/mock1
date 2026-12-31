@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'package:rhymes_and_rhythms/app.dart';
 import 'package:rhymes_and_rhythms/core/enums.dart';
@@ -61,6 +62,11 @@ void main() {
     expect(find.text('Sing'), findsOneWidget);
     expect(find.text('Play'), findsOneWidget);
     expect(find.text('Games'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('Nursery Rhymes (10)'),
+      250,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.text('Nursery Rhymes (10)'), findsOneWidget);
   });
 
@@ -74,6 +80,11 @@ void main() {
 
     controller.setFilter(LanguageFilter.tamil);
     await tester.pump();
+    await tester.scrollUntilVisible(
+      find.text('Nursery Rhymes (5)'),
+      250,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.text('Nursery Rhymes (5)'), findsOneWidget);
     expect(find.text('நிலா நிலா ஓடி வா'), findsOneWidget);
 
@@ -123,5 +134,24 @@ void main() {
     expect(find.text('Rhythm Games'), findsOneWidget);
     expect(find.text('Beat Party'), findsOneWidget);
     expect(find.text('Copy Beat'), findsOneWidget);
+  });
+
+  testWidgets('Home screen shows large illustrated activity buttons and parent area', (tester) async {
+    final audio = NoopAudioService();
+    final controller = await tester.runAsync(() => _createInitializedController(audio));
+    addTearDown(controller!.dispose);
+
+    await tester.pumpWidget(RhymesAndRhythmsApp(controller: controller));
+    await tester.pump();
+
+    expect(find.text('Sing Along'), findsOneWidget);
+    expect(find.text('Play Instruments'), findsOneWidget);
+    expect(find.text('Rhythm Games'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('For Grown-ups'),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
+    expect(find.text('For Grown-ups'), findsOneWidget);
   });
 }
