@@ -1,5 +1,7 @@
+import 'dart:io';
+
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
 
 import 'package:rhymes_and_rhythms/app.dart';
 import 'package:rhymes_and_rhythms/core/enums.dart';
@@ -8,12 +10,28 @@ import 'package:rhymes_and_rhythms/repositories/repositories.dart';
 import 'package:rhymes_and_rhythms/services/audio_service.dart';
 import 'package:rhymes_and_rhythms/services/storage_service.dart';
 
+/// Reads the real bundled JSON files directly from disk so widget tests
+/// never stall on FakeAsync asset channel caching across test cases.
+class _DiskAssetBundle extends CachingAssetBundle {
+  @override
+  Future<ByteData> load(String key) async {
+    final bytes = await File(key).readAsBytes();
+    return ByteData.sublistView(bytes);
+  }
+
+  @override
+  Future<String> loadString(String key, {bool cache = true}) {
+    return File(key).readAsString();
+  }
+}
+
 Future<AppController> _createInitializedController(NoopAudioService audio) async {
+  final bundle = _DiskAssetBundle();
   final store = InMemoryStore();
   final controller = AppController(
-    rhymeRepository: RhymeRepository(),
-    characterRepository: CharacterRepository(),
-    instrumentRepository: InstrumentRepository(),
+    rhymeRepository: RhymeRepository(bundle: bundle),
+    characterRepository: CharacterRepository(bundle: bundle),
+    instrumentRepository: InstrumentRepository(bundle: bundle),
     progressRepository: ProgressRepository(StorageService(store)),
     audioService: audio,
   );
@@ -26,7 +44,8 @@ void main() {
 
   testWidgets('Loads bundled bilingual catalog and renders 4-tab shell', (tester) async {
     final audio = NoopAudioService();
-    final controller = await _createInitializedController(audio);
+    final controller = await tester.runAsync(() => _createInitializedController(audio));
+    addTearDown(controller!.dispose);
 
     expect(controller.songs.length, 10);
     expect(controller.songs.where((s) => s.language == RhymeLanguage.english).length, 5);
@@ -47,7 +66,8 @@ void main() {
 
   testWidgets('Filters Tamil/English songs and toggles favorites', (tester) async {
     final audio = NoopAudioService();
-    final controller = await _createInitializedController(audio);
+    final controller = await tester.runAsync(() => _createInitializedController(audio));
+    addTearDown(controller!.dispose);
 
     await tester.pumpWidget(RhymesAndRhythmsApp(controller: controller));
     await tester.pump();
@@ -65,7 +85,8 @@ void main() {
 
   testWidgets('Character tap reacts and instrument pad triggers audio & progress', (tester) async {
     final audio = NoopAudioService();
-    final controller = await _createInitializedController(audio);
+    final controller = await tester.runAsync(() => _createInitializedController(audio));
+    addTearDown(controller!.dispose);
 
     await tester.pumpWidget(RhymesAndRhythmsApp(controller: controller));
     await tester.pump();
@@ -79,14 +100,15 @@ void main() {
     expect(find.text('Play Instruments'), findsOneWidget);
 
     await tester.tap(find.text('Boom'));
-    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 200));
     expect(controller.playedInstruments, contains('drum'));
     expect(audio.playedAssets, contains('assets/audio/drum_boom.wav'));
   });
 
   testWidgets('Sing and Games tabs render cleanly', (tester) async {
     final audio = NoopAudioService();
-    final controller = await _createInitializedController(audio);
+    final controller = await tester.runAsync(() => _createInitializedController(audio));
+    addTearDown(controller!.dispose);
 
     await tester.pumpWidget(RhymesAndRhythmsApp(controller: controller));
     await tester.pump();

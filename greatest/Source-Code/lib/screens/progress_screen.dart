@@ -93,7 +93,7 @@ class ProgressScreen extends StatelessWidget {
                       ),
                       subtitle: Text('Matched ${session.beatsHit}/${session.totalBeats} beats'),
                       trailing: Text(
-                        '${'★' * session.starsEarned}',
+                        '★' * session.starsEarned,
                         style: TextStyle(color: Colors.amber.shade700, fontSize: 18),
                       ),
                     ),
